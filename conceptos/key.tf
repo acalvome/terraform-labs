@@ -10,15 +10,15 @@ resource "local_file" "key_file" {
 
 output "key" {
   value = tls_private_key.privateKey.private_key_pem
-  sensitive = false
+  sensitive = true
 }
 
 output "key2" {
   value = tls_private_key.privateKey.private_key_pem_pkcs8
-  sensitive = false
+  sensitive = true
 }
 
 output "key3" {
   value = tls_private_key.privateKey.private_key_openssh
-  sensitive = false
+  sensitive = true
 }
