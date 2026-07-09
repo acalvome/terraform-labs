@@ -28,6 +28,11 @@ output "vm_az" {
   value = module.my_ec2.vm_az
 }
 
+output "vm_sg" {
+  description = "EC2 SG Name"
+  value = module.my_security_group.security_group_id
+}
+
 output "owner" {
   description = "Owner"
   value = var.tags.owner
